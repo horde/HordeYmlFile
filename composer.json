@@ -21,13 +21,13 @@
         "issues": "https://github.com/horde/horde/issues",
         "source": "https://github.com/horde/HordeYmlFile"
     },
-    "time": "2026-11-13",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8.2",
-        "horde/composer": "^1 || dev-FRAMEWORK_6_0",
-        "horde/version": "^1 || dev-FRAMEWORK_6_0",
-        "horde/yaml": "^3 || dev-FRAMEWORK_6_0"
+        "horde/composer": "^1",
+        "horde/version": "^1",
+        "horde/yaml": "^3"
     },
     "require-dev": {
         "phpunit/phpunit": "^12",
@@ -51,7 +51,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "1.x-dev"
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
